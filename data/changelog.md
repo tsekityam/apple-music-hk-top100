@@ -2,6 +2,7 @@
 
 Daily #1 song from Apple Music Top 100: Hong Kong.
 
+- **2026-12-01** — #1: 無人駕駛 (5:55pm on the bus) [Live] — Kiri T (100 tracks, source=public_page_scrape)
 - **2026-11-30** — #1: Hong Kong (feat. 王菲季候風) — The Weeknd (100 tracks, source=public_page_scrape)
 - **2026-11-29** — #1: Hong Kong (feat. 王菲季候風) — The Weeknd (100 tracks, source=public_page_scrape)
 - **2026-11-28** — #1: Hong Kong (feat. 王菲季候風) — The Weeknd (100 tracks, source=public_page_scrape)
