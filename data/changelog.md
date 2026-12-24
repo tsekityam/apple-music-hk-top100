@@ -2,6 +2,7 @@
 
 Daily #1 song from Apple Music Top 100: Hong Kong.
 
+- **2026-12-24** — #1: 無人駕駛 (5:55pm on the bus) [Live] — Kiri T (100 tracks, source=public_page_scrape)
 - **2026-12-23** — #1: 無人駕駛 (5:55pm on the bus) [Live] — Kiri T (100 tracks, source=public_page_scrape)
 - **2026-12-22** — #1: 無人駕駛 (5:55pm on the bus) [Live] — Kiri T (100 tracks, source=public_page_scrape)
 - **2026-12-21** — #1: 無人駕駛 (5:55pm on the bus) [Live] — Kiri T (100 tracks, source=public_page_scrape)
